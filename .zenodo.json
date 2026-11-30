@@ -1,0 +1,31 @@
+{
+  "title": "Supervised readouts against Chiron on its released test splits: code and aggregate results",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kankaras, Milos",
+      "affiliation": "Center for Psychology",
+      "orcid": "0000-0002-3190-7751"
+    }
+  ],
+  "description": "<p>Code and aggregate results for the research note <em>How much does fine-tuning add? Supervised readouts against Chiron</em>. The note benchmarks general-purpose text embeddings with a ridge readout, and the gpt-6.2-sol frontier model's ratings used directly and through the same readout, against the Chiron model (Ye et al., 2026, arXiv:2611.24830) on the three datasets of the public Chiron data release that carry fixed train and test splits. The archive contains code and aggregate results only: no texts, labels, Chiron files, cached embeddings or model outputs. Code under the MIT licence; results tables under CC BY 4.0.</p>",
+  "keywords": [
+    "psychological measurement",
+    "text-based assessment",
+    "language models",
+    "embeddings",
+    "benchmark",
+    "reliability",
+    "calibration",
+    "Chiron"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2611.24830",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
