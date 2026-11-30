@@ -1,0 +1,9 @@
+The aggregate results in the results/ folder are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Milos Kankaras. Attribution: cite the research note
+"How much does fine-tuning add? Supervised readouts against Chiron" by Milos Kankaras.
+
+The results are aggregate statistics only. The underlying datasets keep their own terms
+(see README.md); none of their texts or labels are included here.

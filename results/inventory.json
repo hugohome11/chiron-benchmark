@@ -1,0 +1,40 @@
+{
+  "covid19_real_world_worry_rw3d": {
+    "n_train": 1357,
+    "n_test": 1133,
+    "test_texts_identical_to_a_train_text": 0,
+    "median_words": 135,
+    "median_chunks": 3,
+    "share_with_2plus_chunks": 0.994,
+    "targets": [
+      "anger",
+      "anxiety"
+    ]
+  },
+  "empathic_reactions_buechel2018": {
+    "n_train": 1009,
+    "n_test": 842,
+    "test_texts_identical_to_a_train_text": 0,
+    "median_words": 74,
+    "median_chunks": 2,
+    "share_with_2plus_chunks": 0.751,
+    "targets": [
+      "empathic_concern"
+    ]
+  },
+  "essays_big5": {
+    "n_train": 2221,
+    "n_test": 123,
+    "test_texts_identical_to_a_train_text": 0,
+    "median_words": 625,
+    "median_chunks": 13,
+    "share_with_2plus_chunks": 0.999,
+    "targets": [
+      "agreeableness",
+      "conscientiousness",
+      "extraversion",
+      "neuroticism",
+      "openness"
+    ]
+  }
+}

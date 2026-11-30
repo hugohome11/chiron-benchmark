@@ -1,0 +1,211 @@
+{
+ "reader": "Claude Opus 5.5 subagents (12 packets, odd and even halves rated by disjoint agents, frontier prompt wording); NOT gpt-6.2-sol",
+ "limitation": "texts rated in batches of 61-150 within one context, not as independent requests",
+ "median_over_constructs": {
+  "claude_direct_spearman_brown": 0.754,
+  "e5l_spearman_brown": 0.717,
+  "oai3l_spearman_brown": 0.814
+ },
+ "rows": [
+  {
+   "domain": "essays_big5",
+   "construct": "extraversion",
+   "n_persons": 123,
+   "claude_direct_sd_half": 1.181,
+   "claude_direct_split_half_r": 0.6,
+   "claude_direct_spearman_brown": 0.75,
+   "claude_direct_spearman_brown_ci95": [
+    0.633,
+    0.831
+   ],
+   "claude_direct_r_half_with_target": 0.266,
+   "e5l_n": 123,
+   "e5l_spearman_brown": 0.705,
+   "e5l_spearman_brown_ci95": [
+    0.567,
+    0.804
+   ],
+   "oai3l_n": 123,
+   "oai3l_spearman_brown": 0.81,
+   "oai3l_spearman_brown_ci95": [
+    0.738,
+    0.863
+   ]
+  },
+  {
+   "domain": "essays_big5",
+   "construct": "neuroticism",
+   "n_persons": 123,
+   "claude_direct_sd_half": 1.251,
+   "claude_direct_split_half_r": 0.637,
+   "claude_direct_spearman_brown": 0.778,
+   "claude_direct_spearman_brown_ci95": [
+    0.705,
+    0.837
+   ],
+   "claude_direct_r_half_with_target": 0.212,
+   "e5l_n": 123,
+   "e5l_spearman_brown": 0.729,
+   "e5l_spearman_brown_ci95": [
+    0.604,
+    0.82
+   ],
+   "oai3l_n": 123,
+   "oai3l_spearman_brown": 0.827,
+   "oai3l_spearman_brown_ci95": [
+    0.74,
+    0.882
+   ]
+  },
+  {
+   "domain": "essays_big5",
+   "construct": "agreeableness",
+   "n_persons": 123,
+   "claude_direct_sd_half": 0.996,
+   "claude_direct_split_half_r": 0.593,
+   "claude_direct_spearman_brown": 0.745,
+   "claude_direct_spearman_brown_ci95": [
+    0.636,
+    0.816
+   ],
+   "claude_direct_r_half_with_target": 0.186,
+   "e5l_n": 123,
+   "e5l_spearman_brown": 0.685,
+   "e5l_spearman_brown_ci95": [
+    0.532,
+    0.784
+   ],
+   "oai3l_n": 123,
+   "oai3l_spearman_brown": 0.832,
+   "oai3l_spearman_brown_ci95": [
+    0.765,
+    0.881
+   ]
+  },
+  {
+   "domain": "essays_big5",
+   "construct": "conscientiousness",
+   "n_persons": 123,
+   "claude_direct_sd_half": 1.127,
+   "claude_direct_split_half_r": 0.646,
+   "claude_direct_spearman_brown": 0.785,
+   "claude_direct_spearman_brown_ci95": [
+    0.709,
+    0.846
+   ],
+   "claude_direct_r_half_with_target": 0.229,
+   "e5l_n": 123,
+   "e5l_spearman_brown": 0.744,
+   "e5l_spearman_brown_ci95": [
+    0.635,
+    0.831
+   ],
+   "oai3l_n": 123,
+   "oai3l_spearman_brown": 0.818,
+   "oai3l_spearman_brown_ci95": [
+    0.737,
+    0.876
+   ]
+  },
+  {
+   "domain": "essays_big5",
+   "construct": "openness",
+   "n_persons": 123,
+   "claude_direct_sd_half": 1.292,
+   "claude_direct_split_half_r": 0.813,
+   "claude_direct_spearman_brown": 0.897,
+   "claude_direct_spearman_brown_ci95": [
+    0.846,
+    0.931
+   ],
+   "claude_direct_r_half_with_target": 0.346,
+   "e5l_n": 123,
+   "e5l_spearman_brown": 0.893,
+   "e5l_spearman_brown_ci95": [
+    0.844,
+    0.93
+   ],
+   "oai3l_n": 123,
+   "oai3l_spearman_brown": 0.889,
+   "oai3l_spearman_brown_ci95": [
+    0.831,
+    0.928
+   ]
+  },
+  {
+   "domain": "covid19_real_world_worry_rw3d",
+   "construct": "anger",
+   "n_persons": 300,
+   "claude_direct_sd_half": 2.217,
+   "claude_direct_split_half_r": 0.507,
+   "claude_direct_spearman_brown": 0.673,
+   "claude_direct_spearman_brown_ci95": [
+    0.578,
+    0.75
+   ],
+   "claude_direct_r_half_with_target": 0.302,
+   "e5l_n": 300,
+   "e5l_spearman_brown": 0.672,
+   "e5l_spearman_brown_ci95": [
+    0.579,
+    0.746
+   ],
+   "oai3l_n": 300,
+   "oai3l_spearman_brown": 0.717,
+   "oai3l_spearman_brown_ci95": [
+    0.64,
+    0.778
+   ]
+  },
+  {
+   "domain": "covid19_real_world_worry_rw3d",
+   "construct": "anxiety",
+   "n_persons": 300,
+   "claude_direct_sd_half": 1.787,
+   "claude_direct_split_half_r": 0.511,
+   "claude_direct_spearman_brown": 0.677,
+   "claude_direct_spearman_brown_ci95": [
+    0.595,
+    0.743
+   ],
+   "claude_direct_r_half_with_target": 0.505,
+   "e5l_n": 300,
+   "e5l_spearman_brown": 0.585,
+   "e5l_spearman_brown_ci95": [
+    0.475,
+    0.672
+   ],
+   "oai3l_n": 300,
+   "oai3l_spearman_brown": 0.671,
+   "oai3l_spearman_brown_ci95": [
+    0.593,
+    0.737
+   ]
+  },
+  {
+   "domain": "empathic_reactions_buechel2018",
+   "construct": "empathic_concern",
+   "n_persons": 300,
+   "claude_direct_sd_half": 1.752,
+   "claude_direct_split_half_r": 0.609,
+   "claude_direct_spearman_brown": 0.757,
+   "claude_direct_spearman_brown_ci95": [
+    0.693,
+    0.808
+   ],
+   "claude_direct_r_half_with_target": 0.355,
+   "e5l_n": 300,
+   "e5l_spearman_brown": 0.739,
+   "e5l_spearman_brown_ci95": [
+    0.673,
+    0.795
+   ],
+   "oai3l_n": 300,
+   "oai3l_spearman_brown": 0.763,
+   "oai3l_spearman_brown_ci95": [
+    0.704,
+    0.812
+   ]
+  }
+ ]
+}

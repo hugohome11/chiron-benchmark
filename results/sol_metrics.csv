@@ -1,0 +1,20 @@
+method,domain,construct,n_train,n_test,r,r_ci95,r_biserial_corrected,accuracy,cv10_all_r,cv10_all_r_biserial,mae,sd_ratio,calib_slope,calib_intercept,chiron_r,chiron_mae,gpt6sol_r,gpt6sol_mae
+direct,essays_big5,extraversion,2221,123,0.3,"[0.13, 0.453]",0.376,0.61,0.256,0.321,,,,,,,,
+hybrid,essays_big5,extraversion,2221,123,0.307,"[0.138, 0.459]",0.385,0.618,0.259,0.325,,,,,,,,
+direct,essays_big5,neuroticism,2221,123,0.278,"[0.106, 0.434]",0.349,0.642,0.288,0.361,,,,,,,,
+hybrid,essays_big5,neuroticism,2221,123,0.225,"[0.05, 0.387]",0.282,0.626,0.294,0.369,,,,,,,,
+direct,essays_big5,agreeableness,2221,123,0.226,"[0.051, 0.387]",0.286,0.593,0.207,0.26,,,,,,,,
+hybrid,essays_big5,agreeableness,2221,123,0.23,"[0.055, 0.391]",0.291,0.593,0.221,0.277,,,,,,,,
+direct,essays_big5,conscientiousness,2221,123,0.252,"[0.078, 0.41]",0.316,0.569,0.274,0.344,,,,,,,,
+hybrid,essays_big5,conscientiousness,2221,123,0.26,"[0.087, 0.417]",0.326,0.569,0.278,0.349,,,,,,,,
+direct,essays_big5,openness,2221,123,0.346,"[0.18, 0.493]",0.435,0.65,0.31,0.389,,,,,,,,
+hybrid,essays_big5,openness,2221,123,0.357,"[0.192, 0.502]",0.449,0.65,0.345,0.432,,,,,,,,
+direct,covid19_real_world_worry_rw3d,anger,1357,1133,0.394,"[0.343, 0.442]",,,,,0.52,1.197,0.329,-0.199,0.4557,0.4094,0.3991,0.4994
+hybrid,covid19_real_world_worry_rw3d,anger,1357,1133,0.442,"[0.394, 0.487]",,,,,0.412,0.501,0.882,-0.027,0.4557,0.4094,0.3991,0.4994
+recal,covid19_real_world_worry_rw3d,anger,1357,1133,0.394,"[0.343, 0.442]",,,,,0.432,0.388,1.014,0.013,0.4557,0.4094,0.3991,0.4994
+direct,covid19_real_world_worry_rw3d,anxiety,1357,1133,0.634,"[0.597, 0.667]",,,,,0.321,0.897,0.706,0.05,0.6386,0.3243,0.6367,0.327
+hybrid,covid19_real_world_worry_rw3d,anxiety,1357,1133,0.643,"[0.608, 0.676]",,,,,0.323,0.666,0.967,0.031,0.6386,0.3243,0.6367,0.327
+recal,covid19_real_world_worry_rw3d,anxiety,1357,1133,0.634,"[0.597, 0.667]",,,,,0.324,0.675,0.939,0.042,0.6386,0.3243,0.6367,0.327
+direct,empathic_reactions_buechel2018,empathic_concern,1009,842,0.378,"[0.319, 0.435]",,,,,0.547,1.003,0.377,-0.133,0.4728,0.4296,0.3321,0.5916
+hybrid,empathic_reactions_buechel2018,empathic_concern,1009,842,0.439,"[0.382, 0.492]",,,,,0.436,0.486,0.903,-0.016,0.4728,0.4296,0.3321,0.5916
+recal,empathic_reactions_buechel2018,empathic_concern,1009,842,0.378,"[0.319, 0.435]",,,,,0.454,0.452,0.837,-0.009,0.4728,0.4296,0.3321,0.5916

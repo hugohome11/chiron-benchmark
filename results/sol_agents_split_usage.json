@@ -1,0 +1,15 @@
+{
+  "reader": "GPT-6.2 Sol Codex subagents",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "route": "Codex subagents",
+  "api_requests": 0,
+  "api_cost_usd": 0,
+  "texts_requested": 1446,
+  "texts_rated": 1446,
+  "missing_or_invalid_ratings": 0,
+  "rating_packets": 16,
+  "fixed_sample_sha256": "293c1579f105afc98f9b4c514bc6a6621d8068014e52012c3a9817742947455f",
+  "full_text_ratings_sha256": "33b500a35015a152f6a994554d9d09846b82352808a5cb389b012550229702c5",
+  "method": "Odd and even text halves rated by disjoint Codex agents. Each agent rated multiple halves from different people in one context. The hybrid readout uses the existing full-text API ratings on the training split."
+}

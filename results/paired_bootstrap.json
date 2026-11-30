@@ -1,0 +1,1756 @@
+{
+  "B": 5000,
+  "seed": 20261128,
+  "rows": [
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.027,
+      "ci95": [
+        -0.047,
+        -0.008
+      ],
+      "share_boot_gt_0": 0.002,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.101,
+      "ci95": [
+        0.056,
+        0.146
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "e5l - sol_direct",
+      "estimate": 0.043,
+      "ci95": [
+        -0.0,
+        0.088
+      ],
+      "share_boot_gt_0": 0.973,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.005,
+      "ci95": [
+        -0.04,
+        0.031
+      ],
+      "share_boot_gt_0": 0.401,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.128,
+      "ci95": [
+        0.085,
+        0.17
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "oai3l - sol_direct",
+      "estimate": 0.07,
+      "ci95": [
+        0.029,
+        0.114
+      ],
+      "share_boot_gt_0": 0.999,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": 0.022,
+      "ci95": [
+        -0.011,
+        0.057
+      ],
+      "share_boot_gt_0": 0.9,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.058,
+      "ci95": [
+        -0.109,
+        -0.003
+      ],
+      "share_boot_gt_0": 0.017,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.106,
+      "ci95": [
+        -0.154,
+        -0.056
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.048,
+      "ci95": [
+        -0.084,
+        -0.014
+      ],
+      "share_boot_gt_0": 0.004,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "e5l",
+      "estimate": 0.437,
+      "ci95": [
+        0.39,
+        0.482
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "oai3l",
+      "estimate": 0.464,
+      "ci95": [
+        0.418,
+        0.509
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "tfidf",
+      "estimate": 0.336,
+      "ci95": [
+        0.285,
+        0.388
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "sol_direct",
+      "estimate": 0.394,
+      "ci95": [
+        0.341,
+        0.443
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anger",
+      "n": 1133,
+      "comparison": "sol_hybrid",
+      "estimate": 0.442,
+      "ci95": [
+        0.394,
+        0.489
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.038,
+      "ci95": [
+        -0.057,
+        -0.019
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.122,
+      "ci95": [
+        0.078,
+        0.165
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "e5l - sol_direct",
+      "estimate": -0.083,
+      "ci95": [
+        -0.117,
+        -0.048
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.092,
+      "ci95": [
+        -0.123,
+        -0.061
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.16,
+      "ci95": [
+        0.119,
+        0.2
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "oai3l - sol_direct",
+      "estimate": -0.045,
+      "ci95": [
+        -0.075,
+        -0.014
+      ],
+      "share_boot_gt_0": 0.004,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": -0.055,
+      "ci95": [
+        -0.082,
+        -0.028
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.205,
+      "ci95": [
+        -0.249,
+        -0.16
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.214,
+      "ci95": [
+        -0.257,
+        -0.172
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.01,
+      "ci95": [
+        -0.026,
+        0.006
+      ],
+      "share_boot_gt_0": 0.121,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "e5l",
+      "estimate": 0.551,
+      "ci95": [
+        0.506,
+        0.593
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "oai3l",
+      "estimate": 0.589,
+      "ci95": [
+        0.545,
+        0.63
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "tfidf",
+      "estimate": 0.429,
+      "ci95": [
+        0.386,
+        0.471
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "sol_direct",
+      "estimate": 0.634,
+      "ci95": [
+        0.59,
+        0.674
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "anxiety",
+      "n": 1133,
+      "comparison": "sol_hybrid",
+      "estimate": 0.643,
+      "ci95": [
+        0.6,
+        0.683
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.029,
+      "ci95": [
+        -0.057,
+        -0.0
+      ],
+      "share_boot_gt_0": 0.024,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.204,
+      "ci95": [
+        0.14,
+        0.266
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "e5l - sol_direct",
+      "estimate": 0.034,
+      "ci95": [
+        -0.027,
+        0.094
+      ],
+      "share_boot_gt_0": 0.863,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.026,
+      "ci95": [
+        -0.08,
+        0.027
+      ],
+      "share_boot_gt_0": 0.165,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.233,
+      "ci95": [
+        0.168,
+        0.296
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "oai3l - sol_direct",
+      "estimate": 0.063,
+      "ci95": [
+        0.007,
+        0.115
+      ],
+      "share_boot_gt_0": 0.986,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": 0.002,
+      "ci95": [
+        -0.043,
+        0.047
+      ],
+      "share_boot_gt_0": 0.547,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.17,
+      "ci95": [
+        -0.242,
+        -0.093
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.23,
+      "ci95": [
+        -0.297,
+        -0.158
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.06,
+      "ci95": [
+        -0.096,
+        -0.025
+      ],
+      "share_boot_gt_0": 0.001,
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "e5l",
+      "estimate": 0.412,
+      "ci95": [
+        0.355,
+        0.465
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "oai3l",
+      "estimate": 0.441,
+      "ci95": [
+        0.385,
+        0.493
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "tfidf",
+      "estimate": 0.208,
+      "ci95": [
+        0.143,
+        0.274
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "sol_direct",
+      "estimate": 0.378,
+      "ci95": [
+        0.317,
+        0.437
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "empathic_concern",
+      "n": 842,
+      "comparison": "sol_hybrid",
+      "estimate": 0.439,
+      "ci95": [
+        0.384,
+        0.493
+      ],
+      "statistic": "held-out r"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.052,
+      "ci95": [
+        -0.085,
+        -0.003
+      ],
+      "share_boot_gt_0": 0.016,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.111,
+      "ci95": [
+        0.065,
+        0.152
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "e5l - sol_direct",
+      "estimate": -0.087,
+      "ci95": [
+        -0.125,
+        -0.033
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.092,
+      "ci95": [
+        -0.128,
+        -0.039
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.162,
+      "ci95": [
+        0.109,
+        0.193
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "oai3l - sol_direct",
+      "estimate": -0.035,
+      "ci95": [
+        -0.082,
+        0.005
+      ],
+      "share_boot_gt_0": 0.038,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": -0.04,
+      "ci95": [
+        -0.087,
+        -0.002
+      ],
+      "share_boot_gt_0": 0.021,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.198,
+      "ci95": [
+        -0.231,
+        -0.142
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.203,
+      "ci95": [
+        -0.237,
+        -0.15
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.005,
+      "ci95": [
+        -0.026,
+        0.015
+      ],
+      "share_boot_gt_0": 0.276,
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "e5l",
+      "estimate": 0.257,
+      "ci95": [
+        0.226,
+        0.298
+      ],
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "oai3l",
+      "estimate": 0.308,
+      "ci95": [
+        0.268,
+        0.339
+      ],
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "tfidf",
+      "estimate": 0.146,
+      "ci95": [
+        0.118,
+        0.19
+      ],
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "sol_direct",
+      "estimate": 0.344,
+      "ci95": [
+        0.308,
+        0.373
+      ],
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_big5_median",
+      "n": 2344,
+      "comparison": "sol_hybrid",
+      "estimate": 0.349,
+      "ci95": [
+        0.314,
+        0.382
+      ],
+      "statistic": "CV10 biserial r, median of 5 traits"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.083,
+      "ci95": [
+        -0.111,
+        -0.054
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.042,
+      "ci95": [
+        -0.003,
+        0.089
+      ],
+      "share_boot_gt_0": 0.963,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "e5l - sol_direct",
+      "estimate": -0.095,
+      "ci95": [
+        -0.147,
+        -0.044
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.099,
+      "ci95": [
+        -0.144,
+        -0.056
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.125,
+      "ci95": [
+        0.08,
+        0.17
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "oai3l - sol_direct",
+      "estimate": -0.012,
+      "ci95": [
+        -0.061,
+        0.036
+      ],
+      "share_boot_gt_0": 0.311,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": -0.017,
+      "ci95": [
+        -0.06,
+        0.028
+      ],
+      "share_boot_gt_0": 0.232,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.137,
+      "ci95": [
+        -0.195,
+        -0.079
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.141,
+      "ci95": [
+        -0.196,
+        -0.087
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.004,
+      "ci95": [
+        -0.031,
+        0.023
+      ],
+      "share_boot_gt_0": 0.376,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "e5l",
+      "estimate": 0.226,
+      "ci95": [
+        0.176,
+        0.275
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "oai3l",
+      "estimate": 0.308,
+      "ci95": [
+        0.262,
+        0.356
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "tfidf",
+      "estimate": 0.184,
+      "ci95": [
+        0.136,
+        0.233
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "sol_direct",
+      "estimate": 0.321,
+      "ci95": [
+        0.275,
+        0.368
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_extraversion",
+      "n": 2344,
+      "comparison": "sol_hybrid",
+      "estimate": 0.325,
+      "ci95": [
+        0.279,
+        0.371
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.021,
+      "ci95": [
+        -0.042,
+        0.001
+      ],
+      "share_boot_gt_0": 0.03,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.166,
+      "ci95": [
+        0.121,
+        0.21
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "e5l - sol_direct",
+      "estimate": -0.06,
+      "ci95": [
+        -0.102,
+        -0.019
+      ],
+      "share_boot_gt_0": 0.004,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.068,
+      "ci95": [
+        -0.107,
+        -0.029
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.186,
+      "ci95": [
+        0.143,
+        0.23
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "oai3l - sol_direct",
+      "estimate": -0.04,
+      "ci95": [
+        -0.078,
+        0.0
+      ],
+      "share_boot_gt_0": 0.025,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": -0.047,
+      "ci95": [
+        -0.084,
+        -0.01
+      ],
+      "share_boot_gt_0": 0.007,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.226,
+      "ci95": [
+        -0.279,
+        -0.173
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.233,
+      "ci95": [
+        -0.285,
+        -0.183
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.007,
+      "ci95": [
+        -0.027,
+        0.012
+      ],
+      "share_boot_gt_0": 0.224,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "e5l",
+      "estimate": 0.301,
+      "ci95": [
+        0.256,
+        0.347
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "oai3l",
+      "estimate": 0.322,
+      "ci95": [
+        0.277,
+        0.367
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "tfidf",
+      "estimate": 0.135,
+      "ci95": [
+        0.084,
+        0.184
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "sol_direct",
+      "estimate": 0.361,
+      "ci95": [
+        0.317,
+        0.406
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_neuroticism",
+      "n": 2344,
+      "comparison": "sol_hybrid",
+      "estimate": 0.369,
+      "ci95": [
+        0.324,
+        0.412
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.008,
+      "ci95": [
+        -0.032,
+        0.015
+      ],
+      "share_boot_gt_0": 0.252,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.147,
+      "ci95": [
+        0.101,
+        0.193
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "e5l - sol_direct",
+      "estimate": -0.003,
+      "ci95": [
+        -0.053,
+        0.047
+      ],
+      "share_boot_gt_0": 0.452,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.02,
+      "ci95": [
+        -0.064,
+        0.023
+      ],
+      "share_boot_gt_0": 0.183,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.154,
+      "ci95": [
+        0.11,
+        0.2
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "oai3l - sol_direct",
+      "estimate": 0.005,
+      "ci95": [
+        -0.043,
+        0.053
+      ],
+      "share_boot_gt_0": 0.575,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": -0.012,
+      "ci95": [
+        -0.054,
+        0.03
+      ],
+      "share_boot_gt_0": 0.285,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.15,
+      "ci95": [
+        -0.211,
+        -0.09
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.167,
+      "ci95": [
+        -0.224,
+        -0.11
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.017,
+      "ci95": [
+        -0.045,
+        0.011
+      ],
+      "share_boot_gt_0": 0.122,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "e5l",
+      "estimate": 0.257,
+      "ci95": [
+        0.209,
+        0.303
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "oai3l",
+      "estimate": 0.265,
+      "ci95": [
+        0.217,
+        0.312
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "tfidf",
+      "estimate": 0.11,
+      "ci95": [
+        0.059,
+        0.161
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "sol_direct",
+      "estimate": 0.26,
+      "ci95": [
+        0.212,
+        0.306
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_agreeableness",
+      "n": 2344,
+      "comparison": "sol_hybrid",
+      "estimate": 0.277,
+      "ci95": [
+        0.228,
+        0.323
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.03,
+      "ci95": [
+        -0.054,
+        -0.007
+      ],
+      "share_boot_gt_0": 0.005,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.089,
+      "ci95": [
+        0.044,
+        0.133
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "e5l - sol_direct",
+      "estimate": -0.109,
+      "ci95": [
+        -0.164,
+        -0.054
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.114,
+      "ci95": [
+        -0.163,
+        -0.066
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.119,
+      "ci95": [
+        0.075,
+        0.162
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "oai3l - sol_direct",
+      "estimate": -0.078,
+      "ci95": [
+        -0.132,
+        -0.026
+      ],
+      "share_boot_gt_0": 0.002,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": -0.083,
+      "ci95": [
+        -0.131,
+        -0.036
+      ],
+      "share_boot_gt_0": 0.001,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.198,
+      "ci95": [
+        -0.258,
+        -0.138
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.203,
+      "ci95": [
+        -0.261,
+        -0.147
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.005,
+      "ci95": [
+        -0.027,
+        0.016
+      ],
+      "share_boot_gt_0": 0.327,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "e5l",
+      "estimate": 0.235,
+      "ci95": [
+        0.187,
+        0.285
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "oai3l",
+      "estimate": 0.265,
+      "ci95": [
+        0.217,
+        0.313
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "tfidf",
+      "estimate": 0.146,
+      "ci95": [
+        0.096,
+        0.195
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "sol_direct",
+      "estimate": 0.344,
+      "ci95": [
+        0.297,
+        0.389
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_conscientiousness",
+      "n": 2344,
+      "comparison": "sol_hybrid",
+      "estimate": 0.349,
+      "ci95": [
+        0.301,
+        0.395
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.038,
+      "ci95": [
+        -0.056,
+        -0.02
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.097,
+      "ci95": [
+        0.065,
+        0.131
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "e5l - sol_direct",
+      "estimate": 0.021,
+      "ci95": [
+        -0.021,
+        0.063
+      ],
+      "share_boot_gt_0": 0.843,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.022,
+      "ci95": [
+        -0.057,
+        0.014
+      ],
+      "share_boot_gt_0": 0.119,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.135,
+      "ci95": [
+        0.102,
+        0.17
+      ],
+      "share_boot_gt_0": 1.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "oai3l - sol_direct",
+      "estimate": 0.059,
+      "ci95": [
+        0.018,
+        0.099
+      ],
+      "share_boot_gt_0": 0.998,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": 0.016,
+      "ci95": [
+        -0.018,
+        0.051
+      ],
+      "share_boot_gt_0": 0.827,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.076,
+      "ci95": [
+        -0.123,
+        -0.028
+      ],
+      "share_boot_gt_0": 0.002,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.119,
+      "ci95": [
+        -0.163,
+        -0.074
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": -0.043,
+      "ci95": [
+        -0.068,
+        -0.018
+      ],
+      "share_boot_gt_0": 0.0,
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "e5l",
+      "estimate": 0.411,
+      "ci95": [
+        0.367,
+        0.455
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "oai3l",
+      "estimate": 0.448,
+      "ci95": [
+        0.406,
+        0.492
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "tfidf",
+      "estimate": 0.313,
+      "ci95": [
+        0.266,
+        0.36
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "sol_direct",
+      "estimate": 0.389,
+      "ci95": [
+        0.344,
+        0.434
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_openness",
+      "n": 2344,
+      "comparison": "sol_hybrid",
+      "estimate": 0.432,
+      "ci95": [
+        0.389,
+        0.475
+      ],
+      "statistic": "CV10 biserial r"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "e5l - oai3l",
+      "estimate": -0.011,
+      "ci95": [
+        -0.041,
+        0.018
+      ],
+      "share_boot_gt_0": 0.207,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "e5l - tfidf",
+      "estimate": 0.05,
+      "ci95": [
+        0.008,
+        0.094
+      ],
+      "share_boot_gt_0": 0.99,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "e5l - sol_direct",
+      "estimate": -0.008,
+      "ci95": [
+        -0.062,
+        0.046
+      ],
+      "share_boot_gt_0": 0.382,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "e5l - sol_hybrid",
+      "estimate": -0.007,
+      "ci95": [
+        -0.05,
+        0.037
+      ],
+      "share_boot_gt_0": 0.387,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "oai3l - tfidf",
+      "estimate": 0.062,
+      "ci95": [
+        0.023,
+        0.101
+      ],
+      "share_boot_gt_0": 0.999,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "oai3l - sol_direct",
+      "estimate": 0.003,
+      "ci95": [
+        -0.05,
+        0.057
+      ],
+      "share_boot_gt_0": 0.539,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "oai3l - sol_hybrid",
+      "estimate": 0.005,
+      "ci95": [
+        -0.037,
+        0.049
+      ],
+      "share_boot_gt_0": 0.585,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "tfidf - sol_direct",
+      "estimate": -0.059,
+      "ci95": [
+        -0.117,
+        0.0
+      ],
+      "share_boot_gt_0": 0.024,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "tfidf - sol_hybrid",
+      "estimate": -0.057,
+      "ci95": [
+        -0.109,
+        -0.005
+      ],
+      "share_boot_gt_0": 0.013,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "sol_direct - sol_hybrid",
+      "estimate": 0.002,
+      "ci95": [
+        -0.036,
+        0.041
+      ],
+      "share_boot_gt_0": 0.516,
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "e5l",
+      "estimate": 0.605,
+      "ci95": [
+        0.564,
+        0.644
+      ],
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "oai3l",
+      "estimate": 0.616,
+      "ci95": [
+        0.579,
+        0.654
+      ],
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "tfidf",
+      "estimate": 0.554,
+      "ci95": [
+        0.515,
+        0.593
+      ],
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "sol_direct",
+      "estimate": 0.613,
+      "ci95": [
+        0.566,
+        0.659
+      ],
+      "statistic": "test accuracy, mean of 5 traits"
+    },
+    {
+      "construct": "essays_accuracy",
+      "n": 123,
+      "comparison": "sol_hybrid",
+      "estimate": 0.611,
+      "ci95": [
+        0.571,
+        0.65
+      ],
+      "statistic": "test accuracy, mean of 5 traits"
+    }
+  ]
+}

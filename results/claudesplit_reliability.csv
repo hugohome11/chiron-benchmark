@@ -1,0 +1,9 @@
+domain,construct,n_persons,claude_direct_sd_half,claude_direct_split_half_r,claude_direct_spearman_brown,claude_direct_spearman_brown_ci95,claude_direct_r_half_with_target,e5l_n,e5l_spearman_brown,e5l_spearman_brown_ci95,oai3l_n,oai3l_spearman_brown,oai3l_spearman_brown_ci95
+essays_big5,extraversion,123,1.181,0.6,0.75,"[0.633, 0.831]",0.266,123,0.705,"[0.567, 0.804]",123,0.81,"[0.738, 0.863]"
+essays_big5,neuroticism,123,1.251,0.637,0.778,"[0.705, 0.837]",0.212,123,0.729,"[0.604, 0.82]",123,0.827,"[0.74, 0.882]"
+essays_big5,agreeableness,123,0.996,0.593,0.745,"[0.636, 0.816]",0.186,123,0.685,"[0.532, 0.784]",123,0.832,"[0.765, 0.881]"
+essays_big5,conscientiousness,123,1.127,0.646,0.785,"[0.709, 0.846]",0.229,123,0.744,"[0.635, 0.831]",123,0.818,"[0.737, 0.876]"
+essays_big5,openness,123,1.292,0.813,0.897,"[0.846, 0.931]",0.346,123,0.893,"[0.844, 0.93]",123,0.889,"[0.831, 0.928]"
+covid19_real_world_worry_rw3d,anger,300,2.217,0.507,0.673,"[0.578, 0.75]",0.302,300,0.672,"[0.579, 0.746]",300,0.717,"[0.64, 0.778]"
+covid19_real_world_worry_rw3d,anxiety,300,1.787,0.511,0.677,"[0.595, 0.743]",0.505,300,0.585,"[0.475, 0.672]",300,0.671,"[0.593, 0.737]"
+empathic_reactions_buechel2018,empathic_concern,300,1.752,0.609,0.757,"[0.693, 0.808]",0.355,300,0.739,"[0.673, 0.795]",300,0.763,"[0.704, 0.812]"

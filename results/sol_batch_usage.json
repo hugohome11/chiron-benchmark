@@ -1,0 +1,11 @@
+{
+  "model": "gpt-6.2-sol",
+  "succeeded": 6685,
+  "usage_tokens": {
+    "input": 8153647,
+    "cached": 0,
+    "output": 1736544,
+    "reasoning": 0
+  },
+  "note": "Full-text gpt-6.2-sol run of 2026-11-30, Batch API, reasoning effort low. 6,685 requests. Cost at batch prices about USD 16.84."
+}

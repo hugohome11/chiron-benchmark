@@ -1,0 +1,369 @@
+{
+  "summary": {
+    "missing_or_failed": {
+      "essays_big5": 0,
+      "covid19_real_world_worry_rw3d": 0,
+      "empathic_reactions_buechel2018": 0
+    },
+    "direct": {
+      "essays_mean_accuracy": 0.613,
+      "essays_mean_accuracy_ci95": [
+        0.5675,
+        0.6585
+      ],
+      "essays_median_r_biserial_test": 0.349,
+      "essays_median_r_biserial_cv10": 0.344
+    },
+    "hybrid": {
+      "essays_mean_accuracy": 0.6114,
+      "essays_mean_accuracy_ci95": [
+        0.5707,
+        0.6504
+      ],
+      "essays_median_r_biserial_test": 0.326,
+      "essays_median_r_biserial_cv10": 0.349
+    }
+  },
+  "rows": [
+    {
+      "method": "direct",
+      "domain": "essays_big5",
+      "construct": "extraversion",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.3,
+      "r_ci95": [
+        0.13,
+        0.453
+      ],
+      "r_biserial_corrected": 0.376,
+      "accuracy": 0.61,
+      "cv10_all_r": 0.256,
+      "cv10_all_r_biserial": 0.321
+    },
+    {
+      "method": "hybrid",
+      "domain": "essays_big5",
+      "construct": "extraversion",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.307,
+      "r_ci95": [
+        0.138,
+        0.459
+      ],
+      "r_biserial_corrected": 0.385,
+      "accuracy": 0.618,
+      "cv10_all_r": 0.259,
+      "cv10_all_r_biserial": 0.325
+    },
+    {
+      "method": "direct",
+      "domain": "essays_big5",
+      "construct": "neuroticism",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.278,
+      "r_ci95": [
+        0.106,
+        0.434
+      ],
+      "r_biserial_corrected": 0.349,
+      "accuracy": 0.642,
+      "cv10_all_r": 0.288,
+      "cv10_all_r_biserial": 0.361
+    },
+    {
+      "method": "hybrid",
+      "domain": "essays_big5",
+      "construct": "neuroticism",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.225,
+      "r_ci95": [
+        0.05,
+        0.387
+      ],
+      "r_biserial_corrected": 0.282,
+      "accuracy": 0.626,
+      "cv10_all_r": 0.294,
+      "cv10_all_r_biserial": 0.369
+    },
+    {
+      "method": "direct",
+      "domain": "essays_big5",
+      "construct": "agreeableness",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.226,
+      "r_ci95": [
+        0.051,
+        0.387
+      ],
+      "r_biserial_corrected": 0.286,
+      "accuracy": 0.593,
+      "cv10_all_r": 0.207,
+      "cv10_all_r_biserial": 0.26
+    },
+    {
+      "method": "hybrid",
+      "domain": "essays_big5",
+      "construct": "agreeableness",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.23,
+      "r_ci95": [
+        0.055,
+        0.391
+      ],
+      "r_biserial_corrected": 0.291,
+      "accuracy": 0.593,
+      "cv10_all_r": 0.221,
+      "cv10_all_r_biserial": 0.277
+    },
+    {
+      "method": "direct",
+      "domain": "essays_big5",
+      "construct": "conscientiousness",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.252,
+      "r_ci95": [
+        0.078,
+        0.41
+      ],
+      "r_biserial_corrected": 0.316,
+      "accuracy": 0.569,
+      "cv10_all_r": 0.274,
+      "cv10_all_r_biserial": 0.344
+    },
+    {
+      "method": "hybrid",
+      "domain": "essays_big5",
+      "construct": "conscientiousness",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.26,
+      "r_ci95": [
+        0.087,
+        0.417
+      ],
+      "r_biserial_corrected": 0.326,
+      "accuracy": 0.569,
+      "cv10_all_r": 0.278,
+      "cv10_all_r_biserial": 0.349
+    },
+    {
+      "method": "direct",
+      "domain": "essays_big5",
+      "construct": "openness",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.346,
+      "r_ci95": [
+        0.18,
+        0.493
+      ],
+      "r_biserial_corrected": 0.435,
+      "accuracy": 0.65,
+      "cv10_all_r": 0.31,
+      "cv10_all_r_biserial": 0.389
+    },
+    {
+      "method": "hybrid",
+      "domain": "essays_big5",
+      "construct": "openness",
+      "n_train": 2221,
+      "n_test": 123,
+      "r": 0.357,
+      "r_ci95": [
+        0.192,
+        0.502
+      ],
+      "r_biserial_corrected": 0.449,
+      "accuracy": 0.65,
+      "cv10_all_r": 0.345,
+      "cv10_all_r_biserial": 0.432
+    },
+    {
+      "method": "direct",
+      "domain": "covid19_real_world_worry_rw3d",
+      "construct": "anger",
+      "n_train": 1357,
+      "n_test": 1133,
+      "r": 0.394,
+      "r_ci95": [
+        0.343,
+        0.442
+      ],
+      "mae": 0.52,
+      "sd_ratio": 1.197,
+      "calib_slope": 0.329,
+      "calib_intercept": -0.199,
+      "chiron_r": 0.4557,
+      "chiron_mae": 0.4094,
+      "gpt6sol_r": 0.3991,
+      "gpt6sol_mae": 0.4994
+    },
+    {
+      "method": "hybrid",
+      "domain": "covid19_real_world_worry_rw3d",
+      "construct": "anger",
+      "n_train": 1357,
+      "n_test": 1133,
+      "r": 0.442,
+      "r_ci95": [
+        0.394,
+        0.487
+      ],
+      "mae": 0.412,
+      "sd_ratio": 0.501,
+      "calib_slope": 0.882,
+      "calib_intercept": -0.027,
+      "chiron_r": 0.4557,
+      "chiron_mae": 0.4094,
+      "gpt6sol_r": 0.3991,
+      "gpt6sol_mae": 0.4994
+    },
+    {
+      "method": "recal",
+      "domain": "covid19_real_world_worry_rw3d",
+      "construct": "anger",
+      "n_train": 1357,
+      "n_test": 1133,
+      "r": 0.394,
+      "r_ci95": [
+        0.343,
+        0.442
+      ],
+      "mae": 0.432,
+      "sd_ratio": 0.388,
+      "calib_slope": 1.014,
+      "calib_intercept": 0.013,
+      "chiron_r": 0.4557,
+      "chiron_mae": 0.4094,
+      "gpt6sol_r": 0.3991,
+      "gpt6sol_mae": 0.4994
+    },
+    {
+      "method": "direct",
+      "domain": "covid19_real_world_worry_rw3d",
+      "construct": "anxiety",
+      "n_train": 1357,
+      "n_test": 1133,
+      "r": 0.634,
+      "r_ci95": [
+        0.597,
+        0.667
+      ],
+      "mae": 0.321,
+      "sd_ratio": 0.897,
+      "calib_slope": 0.706,
+      "calib_intercept": 0.05,
+      "chiron_r": 0.6386,
+      "chiron_mae": 0.3243,
+      "gpt6sol_r": 0.6367,
+      "gpt6sol_mae": 0.327
+    },
+    {
+      "method": "hybrid",
+      "domain": "covid19_real_world_worry_rw3d",
+      "construct": "anxiety",
+      "n_train": 1357,
+      "n_test": 1133,
+      "r": 0.643,
+      "r_ci95": [
+        0.608,
+        0.676
+      ],
+      "mae": 0.323,
+      "sd_ratio": 0.666,
+      "calib_slope": 0.967,
+      "calib_intercept": 0.031,
+      "chiron_r": 0.6386,
+      "chiron_mae": 0.3243,
+      "gpt6sol_r": 0.6367,
+      "gpt6sol_mae": 0.327
+    },
+    {
+      "method": "recal",
+      "domain": "covid19_real_world_worry_rw3d",
+      "construct": "anxiety",
+      "n_train": 1357,
+      "n_test": 1133,
+      "r": 0.634,
+      "r_ci95": [
+        0.597,
+        0.667
+      ],
+      "mae": 0.324,
+      "sd_ratio": 0.675,
+      "calib_slope": 0.939,
+      "calib_intercept": 0.042,
+      "chiron_r": 0.6386,
+      "chiron_mae": 0.3243,
+      "gpt6sol_r": 0.6367,
+      "gpt6sol_mae": 0.327
+    },
+    {
+      "method": "direct",
+      "domain": "empathic_reactions_buechel2018",
+      "construct": "empathic_concern",
+      "n_train": 1009,
+      "n_test": 842,
+      "r": 0.378,
+      "r_ci95": [
+        0.319,
+        0.435
+      ],
+      "mae": 0.547,
+      "sd_ratio": 1.003,
+      "calib_slope": 0.377,
+      "calib_intercept": -0.133,
+      "chiron_r": 0.4728,
+      "chiron_mae": 0.4296,
+      "gpt6sol_r": 0.3321,
+      "gpt6sol_mae": 0.5916
+    },
+    {
+      "method": "hybrid",
+      "domain": "empathic_reactions_buechel2018",
+      "construct": "empathic_concern",
+      "n_train": 1009,
+      "n_test": 842,
+      "r": 0.439,
+      "r_ci95": [
+        0.382,
+        0.492
+      ],
+      "mae": 0.436,
+      "sd_ratio": 0.486,
+      "calib_slope": 0.903,
+      "calib_intercept": -0.016,
+      "chiron_r": 0.4728,
+      "chiron_mae": 0.4296,
+      "gpt6sol_r": 0.3321,
+      "gpt6sol_mae": 0.5916
+    },
+    {
+      "method": "recal",
+      "domain": "empathic_reactions_buechel2018",
+      "construct": "empathic_concern",
+      "n_train": 1009,
+      "n_test": 842,
+      "r": 0.378,
+      "r_ci95": [
+        0.319,
+        0.435
+      ],
+      "mae": 0.454,
+      "sd_ratio": 0.452,
+      "calib_slope": 0.837,
+      "calib_intercept": -0.009,
+      "chiron_r": 0.4728,
+      "chiron_mae": 0.4296,
+      "gpt6sol_r": 0.3321,
+      "gpt6sol_mae": 0.5916
+    }
+  ]
+}
